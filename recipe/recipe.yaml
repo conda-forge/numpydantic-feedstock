@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "2.0.0"
+  version: "2.0.1"
   # key dependency floors to `pip check`
   pydantic_min: "2.7.0"
   numpy_min: "2.0.0"
@@ -17,7 +17,7 @@ package:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/n/numpydantic/numpydantic-${{ version }}.tar.gz
-    sha256: 453f79b6baa99ee7da9c93e5ca8ae3d27ec50f047017cd55837f0756f512165e
+    sha256: 94dbfc95e13100fe7e57bf920ef8924265f0b1c133167c6993151ba2c9e6fdf7
   - target_directory: src/numpydantic/vendor/nptyping
     url: https://raw.githubusercontent.com/ramonhagenaars/nptyping/refs/tags/v2.5.0/LICENSE
     sha256: c9592e4cc7ac9023931008a31cf278ba39a4619b82ec5d045ba069fc3ac81a7b
